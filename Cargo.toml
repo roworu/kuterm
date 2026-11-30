@@ -40,7 +40,7 @@ indexmap = { version = "2", features = ["serde"] }
 # finds escapes in pty output, already in the tree through alacritty
 memchr = "2"
 # reloads config files when they change, without polling them
-notify = "8"
+notify = "9"
 serde = { version = "1", features = ["derive"] }
 serde_json_lenient = { version = "0.2", features = ["preserve_order"] }
 # question patterns of waiting programs, already in the tree through gpui
